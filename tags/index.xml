@@ -11,8 +11,22 @@
     </image>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 20 Nov 2026 09:32:38 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:29:52 +0300</lastBuildDate>
     <atom:link href="https://redrootoct.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kaggle</title>
+      <link>https://redrootoct.github.io/tags/kaggle/</link>
+      <pubDate>Tue, 22 Dec 2026 08:29:52 +0300</pubDate>
+      <guid>https://redrootoct.github.io/tags/kaggle/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ml</title>
+      <link>https://redrootoct.github.io/tags/ml/</link>
+      <pubDate>Tue, 22 Dec 2026 08:29:52 +0300</pubDate>
+      <guid>https://redrootoct.github.io/tags/ml/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Cypher</title>
       <link>https://redrootoct.github.io/tags/cypher/</link>
@@ -39,20 +53,6 @@
       <link>https://redrootoct.github.io/tags/neo4j/</link>
       <pubDate>Fri, 20 Nov 2026 09:32:38 +0300</pubDate>
       <guid>https://redrootoct.github.io/tags/neo4j/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Kaggle</title>
-      <link>https://redrootoct.github.io/tags/kaggle/</link>
-      <pubDate>Wed, 11 Nov 2026 22:17:41 +0300</pubDate>
-      <guid>https://redrootoct.github.io/tags/kaggle/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Ml</title>
-      <link>https://redrootoct.github.io/tags/ml/</link>
-      <pubDate>Wed, 11 Nov 2026 22:17:41 +0300</pubDate>
-      <guid>https://redrootoct.github.io/tags/ml/</guid>
       <description></description>
     </item>
     <item>
